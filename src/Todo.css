@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.flex {
+    display: flex;
+}
+
+.items-center {
+    align-items: center;
+}
+
+.justify-content-center {
+    justify-content: center;
+}
+
+.p-10 {
+    padding: 10px;
+}
+
+.rounded {
+    border-radius: 4px;
+}
+
+.bg-teal {
+    background-color: teal;
+}
+
+.border-2 {
+    border: 2px solid;
+}
+
+.border-red {
+    border: red;
+}
+
+.main {
+    background-color: #8ec0ed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#todo-input {
+
+}
+
+.btn {
+    padding: 10px;
+    background-color: teal;
+    border: 2px solid teal;
+    border-radius: 4px;
+}
+
+.display {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
